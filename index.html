@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Happy 30th, Chris</title>
+<meta name="claude:search" content="A birthday gift page that starts with one huge wrapped present holding a summary video, which opens to reveal a table of numbered presents. Each present opens with a pop of confetti to reveal a video message from a friend, with a short story beside it. Pastel pink unicorn colors with rainbow lettering, twinkling sparkles and a little frog mascot with a unicorn horn, like a digital gift table.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=DM+Sans:opsz,wght@9..40,400;9..40,600;9..40,700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffc8e2,#3a1030);--ink:light-dark(#5a1846,#ffe6f3);--card:light-dark(#fff4fa,#4a1840);--deep:#5a1846;--pink:#ff7ec0;--lav:#b28dff;--mint:#7ee0c3;--sky:#9fe3ff;--butter:#fff1a8}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "DM Sans",system-ui,sans-serif;overflow-x:clip;min-height:100vh}
+h1,h2{font-family:"Bagel Fat One",system-ui,sans-serif;font-weight:400;line-height:1.05;margin:0}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible{outline:3px solid var(--lav);outline-offset:4px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{max-width:1240px;margin:0 auto;padding:32px 20px 0;text-align:center}
+header h1{font-size:clamp(44px,9vw,104px);background:linear-gradient(90deg,#ff5fa8,#ff9a5c,#ffd23f,#5fd9a8,#5fb8ff,#b28dff,#ff5fa8);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(4px 5px 0 var(--deep));animation:shimmer 6s linear infinite}
+@keyframes shimmer{to{background-position:200% 0}}
+header p{font-size:18px;margin:14px auto 0;max-width:34em;font-weight:600}
+.row{display:flex;align-items:flex-end;justify-content:center;gap:14px;margin-top:10px}
+.again{min-height:44px;padding:0 18px;border-radius:99px;border:3px solid var(--deep);background:#fff;color:var(--deep);font-weight:700;font-size:15px;margin-bottom:16px}
+.again[hidden]{display:none}
+.count{background:var(--deep);color:#fff;padding:8px 18px;border-radius:99px;font-weight:700;font-size:15px;margin-bottom:16px}
+.frog{width:132px;height:auto;transform-origin:50% 100%;animation:bob 1.6s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-6px) scale(1.03,.97)}}
+.frog.hop{animation:hop .8s cubic-bezier(.3,1.6,.5,1)}
+@keyframes hop{0%{transform:scale(1.15,.8)}40%{transform:translateY(-46px) rotate(-8deg) scale(.92,1.1)}75%{transform:translateY(0) scale(1.12,.88)}100%{transform:none}}
+.sky{position:fixed;inset:0;pointer-events:none;z-index:-1;overflow:hidden}
+.sky i{position:absolute;color:#fff;font-style:normal;opacity:.85;animation:tw 2.6s ease-in-out infinite}
+@keyframes tw{50%{opacity:.15;transform:scale(.6) rotate(20deg)}}
+</style>
+<div class="sky" id="sky"></div>
+<header>
+  <h1>Happy 30th, Chris!</h1>
+  <div class="row">
+    <span class="count" id="count" hidden>0 of 14 opened</span>
+    <button class="again" id="again" hidden>Wrap them all back up</button>
+    <svg class="frog" id="frog" viewBox="0 0 200 190" role="img" aria-label="A little frog with a unicorn horn">
+      <defs><linearGradient id="horn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff1a8"/><stop offset=".5" stop-color="#ffb3d9"/><stop offset="1" stop-color="#b28dff"/></linearGradient></defs>
+      <g stroke="#5a1846" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+        <ellipse cx="46" cy="176" rx="26" ry="10" fill="#7ed957"/><ellipse cx="154" cy="176" rx="26" ry="10" fill="#7ed957"/>
+        <ellipse cx="100" cy="124" rx="82" ry="56" fill="#7ed957"/>
+        <circle cx="60" cy="70" r="31" fill="#7ed957"/><circle cx="140" cy="70" r="31" fill="#7ed957"/>
+        <ellipse cx="100" cy="140" rx="48" ry="32" fill="#d9f7bd" stroke="none"/>
+        <circle cx="60" cy="70" r="20" fill="#fff"/><circle cx="140" cy="70" r="20" fill="#fff"/>
+        <path d="M80 116 Q100 134 120 116" fill="none"/>
+        <path d="M100 0 L84 66 L116 66 Z" fill="url(#horn)"/>
+        <path d="M90 48 L110 41 M94 30 L106 25" fill="none" stroke-width="3"/>
+      </g>
+      <circle cx="64" cy="74" r="11" fill="#5a1846"/><circle cx="144" cy="74" r="11" fill="#5a1846"/>
+      <circle cx="68" cy="69" r="4" fill="#fff"/><circle cx="148" cy="69" r="4" fill="#fff"/>
+      <ellipse cx="46" cy="114" rx="14" ry="8" fill="#ff8fc8" opacity=".85"/><ellipse cx="154" cy="114" rx="14" ry="8" fill="#ff8fc8" opacity=".85"/>
+    </svg>
+  </div>
+</header>
+
+<style>
+#big{display:grid;place-items:center;padding:0 20px 40px}
+.sc{transform:scale(1.7);margin:80px 0 90px;transition:transform .6s,margin .6s}
+#big.done .sc{transform:scale(1.15);margin:50px 0 30px}
+@media (max-width:600px){.sc{transform:scale(1.45);margin:70px 0 70px}}
+.huge .body::after{top:40px}
+[hidden]{display:none!important}
+main.show .gift{animation:rise .55s cubic-bezier(.2,.9,.3,1.3) both;animation-delay:calc(var(--k)*70ms)}
+@keyframes rise{from{opacity:0;transform:translateY(40px) scale(.6)}}
+</style>
+<section id="big"><button class="gift huge" id="bigbtn" style="--c1:#ff7ec0;--c2:#fff1a8" aria-label="The big present: open me first"><div class="sc"><div class="box"><div class="bow"><i></i><i></i></div><div class="lid"></div><div class="body"></div><img class="peek" src="p/summary.jpg" alt=""></div></div></button></section>
+
+<style>
+main{max-width:1240px;margin:0 auto;padding:20px 20px 80px;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,210px),1fr));gap:44px 28px}
+.gift{background:none;border:0;padding:0;display:flex;flex-direction:column;align-items:center;gap:14px}
+.box{position:relative;width:170px;height:150px;margin-top:34px;transition:transform .2s}
+.gift:hover .box{animation:wiggle .5s}
+@keyframes wiggle{25%{transform:rotate(-4deg)}75%{transform:rotate(4deg)}}
+.body,.lid{position:absolute;left:0;right:0;background:var(--c1);border:4px solid var(--deep);box-shadow:6px 6px 0 var(--deep)}
+.body{border-radius:14px!important}.lid{border-radius:12px!important}
+.body{bottom:0;height:112px;border-radius:6px}
+.lid{top:0;left:-10px;right:-10px;height:42px;border-radius:6px;z-index:2;transition:transform .7s cubic-bezier(.2,.9,.3,1.2),opacity .7s}
+.body::before,.lid::before{content:"";position:absolute;top:0;bottom:0;left:50%;width:26px;margin-left:-13px;background:var(--c2);border-inline:4px solid var(--deep)}
+.body::after{content:"";position:absolute;left:0;right:0;top:44px;height:22px;background:var(--c2);border-block:4px solid var(--deep)}
+.bow{position:absolute;left:50%;top:-30px;width:0;z-index:3;transition:transform .7s,opacity .7s}
+.bow i{position:absolute;top:0;width:44px;height:32px;border:4px solid var(--deep);background:var(--c2);border-radius:50% 50% 50% 50%/60% 60% 40% 40%}
+.bow i:first-child{right:2px;transform:rotate(-18deg)}.bow i:last-child{left:2px;transform:rotate(18deg)}
+.num{position:absolute;z-index:4;right:-14px;bottom:-12px;width:44px;height:44px;border-radius:50%;background:var(--butter);border:4px solid var(--deep);display:grid;place-items:center;font:22px "Bagel Fat One",sans-serif;color:var(--deep)}
+.peek{position:absolute;left:8px;right:8px;bottom:8px;height:92px;object-fit:cover;border-radius:3px;opacity:0;transition:opacity .5s .2s;z-index:1}
+.tag{font-weight:700;font-size:15px;max-width:200px;text-align:center;line-height:1.3}
+.gift.open .lid{transform:translate(30px,-70px) rotate(28deg);opacity:0}
+.gift.open .bow{transform:translateY(-90px) rotate(-30deg);opacity:0}
+.gift.open .body::before,.gift.open .body::after{opacity:0}
+.gift.open .peek{opacity:1}
+.gift.open .tag::after{content:" · watch again";font-weight:400;opacity:.8}
+</style>
+<main id="table" hidden></main>
+
+<style>
+dialog{border:0;padding:0;background:transparent;max-width:min(1000px,94vw);width:100%;color:var(--ink)}
+dialog::backdrop{background:rgba(90,24,70,.78)}
+.sheet{background:var(--card);border:4px solid var(--deep);border-radius:18px;box-shadow:10px 10px 0 var(--deep);display:grid;grid-template-columns:1fr;overflow:hidden;animation:pop .45s cubic-bezier(.2,.9,.3,1.3)}
+@keyframes pop{from{transform:scale(.6) rotate(-3deg);opacity:0}}
+dialog:has(.sheet.tall){max-width:min(460px,94vw)}
+.vid{background:#000;display:grid;place-items:center}
+.vid video{width:100%;max-height:72vh;display:block}
+.story{padding:16px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.story h2{font-size:clamp(24px,3.4vw,34px);color:#e0469a}
+:root[data-theme=dark] .story h2{color:var(--pink)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .story h2{color:var(--pink)}}
+.text{font-size:17px;white-space:pre-line}
+.text.ph{font-style:italic;opacity:.65;border:2px dashed currentColor;border-radius:10px;padding:14px}
+.acts{display:flex;gap:10px;flex-wrap:wrap}
+.acts button{min-height:44px;padding:0 20px;border-radius:99px;border:3px solid var(--deep);font-weight:700;background:#fff;color:var(--deep)}
+.acts .next{background:var(--pink);color:#fff}
+@media (max-width:720px){.vid video{max-height:62vh}.story{padding:14px 16px}}
+#confetti{position:fixed;inset:0;pointer-events:none;z-index:9999}
+</style>
+<dialog id="dlg" aria-label="Present">
+  <div class="sheet" id="sheet">
+    <div class="vid"><video id="vid" controls playsinline preload="none"></video></div>
+    <div class="story">
+      <h2 id="title"></h2>
+      <div class="acts"><button class="next" id="next">Open the next one</button><button id="close">Close</button></div>
+    </div>
+  </div>
+</dialog>
+<canvas id="confetti"></canvas>
+
+<script>
+{
+const G=[
+ {id:'old',tall:1,c:['#ffd6ec','#b28dff'],story:''},
+ {id:'egg',tall:1,c:['#c9f2ff','#ff7ec0'],story:''},
+ {id:'ballroom',c:['#d8ffe8','#ff9ad5'],story:''},
+ {id:'detroit',tall:1,c:['#fff1a8','#b28dff'],story:''},
+ {id:'youngest',c:['#e6d4ff','#5fd9a8'],story:''},
+ {id:'laughs',c:['#ffb3d9','#fff1a8'],story:''},
+ {id:'pepper',c:['#ffffff','#b28dff'],story:''},
+ {id:'hotdogs',c:['#b5ecff','#ff9ad5'],story:''},
+ {id:'thirty',tall:1,c:['#ffe0f0','#5fd9a8'],story:''},
+ {id:'baddie',c:['#ffd6ec','#b28dff'],story:''},
+ {id:'moon',c:['#c9f2ff','#ff7ec0'],story:''},
+ {id:'selfie',c:['#d8ffe8','#ff9ad5'],story:''},
+ {id:'kras',c:['#fff1a8','#b28dff'],story:''},
+ {id:'song',c:['#e6d4ff','#5fd9a8'],story:''},
+];
+const KEY='chris30-opened';
+const sky=document.getElementById('sky');
+sky.innerHTML=Array.from({length:36},(_,k)=>`<i style="left:${(k*37)%100}%;top:${(k*61)%100}%;font-size:${10+(k*7)%18}px;animation-delay:${(k*0.37)%2.6}s">✦</i>`).join('');
+const frog=document.getElementById('frog');
+const hop=()=>{frog.classList.remove('hop');void frog.getBoundingClientRect();frog.classList.add('hop');setTimeout(()=>frog.classList.remove('hop'),850)};
+frog.addEventListener('click',hop);
+let opened=new Set();
+try{opened=new Set(JSON.parse(localStorage.getItem(KEY)||'[]'))}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify([...opened]))}catch(e){}};
+const table=document.getElementById('table'),count=document.getElementById('count');
+table.innerHTML=G.map((g,i)=>`<button class="gift${opened.has(g.id)?' open':''}" data-i="${i}" style="--c1:${g.c[0]};--c2:${g.c[1]};--k:${i}" aria-label="Present ${i+1}">
+ <div class="box"><div class="bow"><i></i><i></i></div><div class="lid"></div><div class="body"></div><img class="peek" src="p/${g.id}.jpg" alt=""><span class="num">${i+1}</span></div></button>`).join('');
+const again=document.getElementById('again');
+const BIG='chris30-big',big=document.getElementById('big'),bigbtn=document.getElementById('bigbtn');
+let bigOpen=false;try{bigOpen=localStorage.getItem(BIG)==='1'}catch(e){}
+const upd=()=>{count.textContent=opened.size===G.length?`All ${G.length} opened · happy birthday!`:`${opened.size} of ${G.length} opened`;again.hidden=!bigOpen&&opened.size===0};
+function setStage(anim){
+  bigbtn.classList.toggle('open',bigOpen);big.classList.toggle('done',bigOpen);
+  table.hidden=!bigOpen;count.hidden=!bigOpen;
+  table.classList.toggle('show',bigOpen&&!!anim);
+  bigbtn.setAttribute('aria-label',bigOpen?'The big present: watch again':'The big present: open me first');
+  upd();
+}
+setStage(false);
+function reveal(){if(table.hidden){setStage(true);hop();setTimeout(()=>table.scrollIntoView({behavior:'smooth',block:'start'}),300)}}
+again.addEventListener('click',()=>{opened.clear();save();bigOpen=false;try{localStorage.removeItem(BIG)}catch(e){};[...table.children].forEach(el=>el.classList.remove('open'));setStage(false);scrollTo({top:0,behavior:'smooth'});hop()});
+
+const dlg=document.getElementById('dlg'),vid=document.getElementById('vid'),sheet=document.getElementById('sheet');
+let cur=-1;
+function show(i){
+  const g=i<0?{id:'summary'}:G[i];cur=i;
+  sheet.classList.toggle('tall',!!g.tall);
+  sheet.style.animation='none';sheet.offsetWidth;sheet.style.animation='';
+  vid.poster=`p/${g.id}.jpg`;vid.src=`v/${g.id}.mp4`;
+  document.getElementById('title').textContent=i<0?'From all of us':`Present ${i+1}`;
+  const nb=document.getElementById('next');nb.textContent=i<0?(table.hidden?'See the full videos':'Back to the full videos'):'Open the next one';
+  nb.hidden=i>=0&&opened.size===G.length;
+  if(!dlg.open)dlg.showModal();
+  vid.play().catch(()=>{});
+}
+function open(i){
+  const el=table.children[i],g=G[i],first=!opened.has(g.id);
+  opened.add(g.id);save();upd();
+  el.classList.add('open');
+  if(first){hop();const r=el.querySelector('.box').getBoundingClientRect();burst(r.left+r.width/2,r.top+r.height/3);setTimeout(()=>show(i),650)}
+  else show(i);
+}
+table.addEventListener('click',e=>{const b=e.target.closest('.gift');if(b)open(+b.dataset.i)});
+bigbtn.addEventListener('click',()=>{
+  if(!bigOpen){bigOpen=true;try{localStorage.setItem(BIG,'1')}catch(e){};bigbtn.classList.add('open');again.hidden=false;hop();const r=bigbtn.querySelector('.box').getBoundingClientRect();burst(r.left+r.width/2,r.top+r.height/3);burst(r.left+r.width/4,r.top+r.height/2);burst(r.left+r.width*3/4,r.top+r.height/2);setTimeout(()=>show(-1),750)}
+  else show(-1);
+});
+document.getElementById('close').addEventListener('click',()=>dlg.close());
+dlg.addEventListener('close',()=>{vid.pause();vid.removeAttribute('src');vid.load();if(cur<0)reveal()});
+dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
+document.getElementById('next').addEventListener('click',()=>{
+  if(cur<0){dlg.close();return}
+  let n=G.findIndex((x,j)=>j>cur&&!opened.has(x.id));if(n<0)n=G.findIndex(x=>!opened.has(x.id));
+  dlg.close();if(n>=0){table.children[n].scrollIntoView({block:'center',behavior:'smooth'});setTimeout(()=>open(n),450)}
+});
+
+const cv=document.getElementById('confetti'),cx=cv.getContext('2d');let P=[],raf=0;
+const COLS=['#ff7ec0','#b28dff','#ffffff','#fff1a8','#9fe3ff','#7ee0c3'];
+function burst(x,y){
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  cv.width=innerWidth;cv.height=innerHeight;
+  for(let k=0;k<140;k++){const a=Math.random()*Math.PI*2,s=4+Math.random()*9;P.push({x,y,vx:Math.cos(a)*s,vy:Math.sin(a)*s-6,r:Math.random()*6,w:6+Math.random()*6,c:COLS[k%COLS.length],l:90+Math.random()*40})}
+  if(!raf)raf=requestAnimationFrame(step);
+}
+function step(){
+  cx.clearRect(0,0,cv.width,cv.height);
+  P=P.filter(p=>p.l-->0);
+  for(const p of P){p.vy+=.28;p.vx*=.98;p.x+=p.vx;p.y+=p.vy;p.r+=.15;cx.save();cx.translate(p.x,p.y);cx.rotate(p.r);cx.fillStyle=p.c;cx.fillRect(-p.w/2,-p.w/4,p.w,p.w/2);cx.restore()}
+  raf=P.length?requestAnimationFrame(step):0;if(!raf)cx.clearRect(0,0,cv.width,cv.height);
+}
+}
+</script>
+</body>
+</html>
